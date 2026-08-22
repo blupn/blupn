@@ -1,82 +1,73 @@
-[blupn-profile-README.md](https://github.com/user-attachments/files/31332088/blupn-profile-README.md)
+[blupn-profile-README (1).md](https://github.com/user-attachments/files/31332163/blupn-profile-README.1.md)
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FFF,100:FF3CAC&height=220&section=header&text=BAHA%20%7C%20BLUPN&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20useful%20things%20for%20Linux%20and%20the%20Web&descAlignY=58&descSize=16)
+# 👾 blupn 👾
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Linux+%26+Open+Source+Enthusiast;Desktop+Application+Developer;Turning+ideas+into+real+projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=900&color=78DCE8&center=true&vCenter=true&width=700&height=55&lines=LINUX+%2B+PYTHON+%2B+WEB;BUILDING+ONE+PIXEL+AT+A+TIME;PRESS+START+TO+EXPLORE)](https://git.io/typing-svg)
 
-### Selam, ben Baha 👋
+`[ PLAYER ONE ]` · `LINUX ENTHUSIAST` · `APP DEVELOPER`
 
-Linux için kullanışlı masaüstü uygulamaları ve modern web projeleri geliştiriyorum.  
-Yeni fikirleri denemeyi, sade arayüzler tasarlamayı ve öğrendiklerimi gerçek projelere dönüştürmeyi seviyorum.
+Kullanışlı masaüstü uygulamaları ve sade web projeleri geliştiriyorum.  
+Fikirleri küçük piksellerden çalışan projelere dönüştürüyorum.
 
 </div>
 
 ---
 
-### 🚀 Öne Çıkan Projeler
+## 🎮 FEATURED PROJECTS
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔒 LostSite</h3>
-      <p align="center">Web sayfalarından seçtiğin ekran görüntülerini tamamen yerel olarak saklayan, mahremiyet odaklı masaüstü uygulaması.</p>
-      <p align="center"><a href="https://github.com/blupn/Lost-site"><b>Projeyi Görüntüle →</b></a></p>
+    <td width="50%" valign="top" align="center">
+      <h2>👾 PIXEL</h2>
+      <p><code>DESKTOP WIDGET</code></p>
+      <p>KDE Plasma için piksel estetiğine sahip, sevimli ve işlevsel masaüstü widget projesi.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PYTHON-181825?style=flat-square&logo=python&logoColor=F9E2AF" alt="Python" />
+        <img src="https://img.shields.io/badge/KDE-181825?style=flat-square&logo=kde&logoColor=89DCEB" alt="KDE" />
+        <img src="https://img.shields.io/badge/8--BIT-181825?style=flat-square&logoColor=CBA6F7" alt="8-bit" />
+      </p>
+      <p><a href="https://github.com/blupn/PIXEL"><b>[ VIEW PROJECT ]</b></a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">✅ Modern Todo App</h3>
-      <p align="center">Günlük işleri düzenlemek için sade, modern ve kullanıcı dostu görev uygulaması.</p>
-      <p align="center"><a href="https://github.com/blupn/modern-todo-app"><b>Projeyi Görüntüle →</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔎 Otto</h3>
-      <p align="center">Hızlı, sade ve dikkat dağıtmayan bir arama deneyimi sunan modern web tabanlı arama arayüzü.</p>
-      <p align="center"><a href="https://otto-search.bahaapan008.chatgpt.site/"><b>Otto'yu Aç →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">👾 PIXEL</h3>
-      <p align="center">KDE Plasma masaüstü için geliştirilen, piksel estetiğine sahip sevimli ve işlevsel widget projesi.</p>
-      <p align="center"><a href="https://github.com/blupn?tab=repositories"><b>Projeyi GitHub'da Bul →</b></a></p>
+    <td width="50%" valign="top" align="center">
+      <h2>🔎 OTTO</h2>
+      <p><code>SEARCH WORKSPACE</code></p>
+      <p>Hızlı, sade ve dikkat dağıtmayan bir deneyim sunan modern web tabanlı arama çalışma alanı.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JAVASCRIPT-181825?style=flat-square&logo=javascript&logoColor=F9E2AF" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-181825?style=flat-square&logo=html5&logoColor=FAB387" alt="HTML5" />
+        <img src="https://img.shields.io/badge/WEB-181825?style=flat-square&logoColor=A6E3A1" alt="Web" />
+      </p>
+      <p><a href="https://github.com/blupn/otto-workspace"><b>[ VIEW PROJECT ]</b></a></p>
     </td>
   </tr>
 </table>
 
-### 🧰 Kullandığım Teknolojiler
+---
+
+## 🧰 INVENTORY
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=FFD43B)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6)
-![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=44A2D6)
-![Qt](https://img.shields.io/badge/PySide6-111827?style=for-the-badge&logo=qt&logoColor=41CD52)
-![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
+![Python](https://img.shields.io/badge/PYTHON-1E1E2E?style=for-the-badge&logo=python&logoColor=F9E2AF)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-1E1E2E?style=for-the-badge&logo=javascript&logoColor=F9E2AF)
+![HTML5](https://img.shields.io/badge/HTML5-1E1E2E?style=for-the-badge&logo=html5&logoColor=FAB387)
+![CSS3](https://img.shields.io/badge/CSS3-1E1E2E?style=for-the-badge&logo=css3&logoColor=89B4FA)
+![SQLite](https://img.shields.io/badge/SQLITE-1E1E2E?style=for-the-badge&logo=sqlite&logoColor=89DCEB)
+![PySide6](https://img.shields.io/badge/PYSIDE6-1E1E2E?style=for-the-badge&logo=qt&logoColor=A6E3A1)
+![Linux](https://img.shields.io/badge/LINUX-1E1E2E?style=for-the-badge&logo=linux&logoColor=F9E2AF)
+![Git](https://img.shields.io/badge/GIT-1E1E2E?style=for-the-badge&logo=git&logoColor=F38BA8)
 
 </div>
 
-### 📊 GitHub İstatistikleri
+---
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=blupn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="blupn GitHub istatistikleri" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blupn&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" alt="En çok kullanılan diller" />
+### 🕹️ CONTINUE?
 
-![GitHub Streak](https://streak-stats.demolab.com?user=blupn&theme=tokyonight&hide_border=true&background=00000000)
+[![blupn](https://img.shields.io/badge/%3E_blupn-313244?style=for-the-badge&logo=github&logoColor=CDD6F4)](https://github.com/blupn)
 
-</div>
-
-### 🌐 Bana Ulaş
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-blupn-181717?style=for-the-badge&logo=github)](https://github.com/blupn)
-
-<sub>💡 Her proje yeni bir şey öğrenmek için bir fırsattır.</sub>
+`© 2026 BLUPN · INSERT COIN TO CONTINUE`
 
 </div>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF3CAC,50:7B2FFF,100:00C9FF&height=120&section=footer)
